@@ -1,0 +1,1 @@
+📖 This wiki is generated from the [User Guide](https://github.com/chrisurf/obsidian-voice/blob/main/docs/README.md) in the repository — changes are made there. · [Report a problem](https://github.com/chrisurf/obsidian-voice/issues)
